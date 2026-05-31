@@ -1,0 +1,12 @@
+{
+  "name": "du-sort",
+  "version": "1.0.0",
+  "description": "A du-like tool that traverses directories and sorts by size",
+  "bin": {
+    "du-sort": "./cli.js"
+  },
+  "files": [
+    "cli.js"
+  ],
+  "license": "MIT"
+}
